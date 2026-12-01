@@ -99,9 +99,10 @@ export function PrivacyPage() {
       <ul>
         <li>To control personalized ads, visit <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a>.</li>
         <li>To opt out of many ad networks at once, visit <a href="https://www.aboutads.info/choices" target="_blank" rel="noopener noreferrer">aboutads.info/choices</a>.</li>
-        <li>If you are in the European Economic Area, the United Kingdom, or Switzerland, you may see a consent prompt before personalized ads are shown.</li>
+        <li>If you are in the European Economic Area, the United Kingdom, or Switzerland, Google may ask for your consent before personalized ads are shown.</li>
       </ul>
       <p>{PRODUCT} does not use its own advertising or analytics trackers. Google’s cookies are governed by <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google’s policy for sites that use its services</a>.</p>
+      <p>To learn how Google uses data when you use our partners’ sites or apps, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data when you use our partners’ sites or apps</a>.</p>
 
       <h2>How long we keep it</h2>
       <ul>
